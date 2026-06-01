@@ -1,0 +1,13 @@
+{
+  "name": "event-website-generator",
+  "version": "1.0.0",
+  "description": "A simple Node.js project to acknowledge the build requirement for the event website.",
+  "main": "index.js",
+  "scripts": {
+    "start": "echo 'This project is for generating a static HTML file. No runtime Node.js server needed.'",
+    "build": "echo 'No explicit build step needed as the HTML, CSS, and JS are inlined.'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
